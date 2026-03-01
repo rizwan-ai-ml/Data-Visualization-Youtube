@@ -1,11 +1,15 @@
-# 📊 Data Visualization Project (IPL Dataset)
+# 📊 IPL Data Visualization & Analysis Project
 
-This repository contains data visualization and basic data analysis projects using Python.  
-The project focuses on exploring and visualizing the IPL dataset using different visualization libraries.
+## 🔍 Project Overview
+
+This repository contains an in-depth Data Visualization and Exploratory Data Analysis (EDA) project performed on the IPL dataset using Python.  
+The objective of this project is to analyze match data, identify patterns, and generate meaningful insights through visual representation techniques.
+
+This project demonstrates practical knowledge of data preprocessing, statistical analysis, and visualization techniques used in real-world data science workflows.
 
 ---
 
-## 🚀 Technologies Used
+## 🚀 Tech Stack
 
 - Python
 - NumPy
@@ -13,41 +17,76 @@ The project focuses on exploring and visualizing the IPL dataset using different
 - Matplotlib
 - Seaborn
 - Plotly
+- Cufflinks
 - Jupyter Notebook
 
 ---
 
-## 📂 Project Files
+## 📁 Repository Structure
 
-- `Categoricalplots.ipynb` – Categorical data visualization
-- `Distributionplot.ipynb` – Distribution analysis
-- `Matplotlib.ipynb` – Matplotlib basic plots
-- `Matrixplot.ipynb` – Correlation matrix visualization
-- `plotlyandcufflinks.ipynb` – Interactive visualizations
-- `regression.ipynb` – Regression analysis
-- `IPL.csv` – Dataset used for analysis
-
----
-
-## 📈 Features
-
-- Data cleaning and preprocessing
-- Categorical data visualization
-- Distribution plots
-- Correlation heatmaps
-- Regression analysis
-- Interactive charts using Plotly
+| File Name | Description |
+|-----------|-------------|
+| `IPL.csv` | Dataset used for analysis |
+| `Categoricalplots.ipynb` | Visualization of categorical features |
+| `Distributionplot.ipynb` | Distribution analysis of numerical features |
+| `Matplotlib.ipynb` | Basic data visualization using Matplotlib |
+| `Matrixplot.ipynb` | Correlation heatmaps and matrix visualization |
+| `plotlyandcufflinks.ipynb` | Interactive visualizations |
+| `regression.ipynb` | Regression analysis and trend visualization |
 
 ---
 
-## 🎯 Objective
+## 📈 Key Features
 
-The main objective of this project is to understand data visualization techniques and gain practical experience in analyzing real-world datasets.
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Categorical Data Visualization
+- Distribution Analysis
+- Correlation Heatmap
+- Regression Analysis
+- Interactive Dashboards using Plotly
 
 ---
 
-## 📌 How to Run
+## 🎯 Project Objectives
+
+- Understand IPL match data patterns
+- Identify performance trends
+- Apply statistical visualization techniques
+- Build strong foundations in Data Visualization
+
+---
+
+## 🛠 How to Run the Project
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/Data-Visualization-Youtube.git
+   git clone https://github.com/rizwan-ai-ml/Data-Visualization-Youtube.git
+
+Navigate into the project folder:
+
+cd Data-Visualization-Youtube
+
+Open Jupyter Notebook:
+
+jupyter notebook
+
+Run the notebooks sequentially.
+
+📊 Skills Demonstrated
+
+Data Analysis
+
+Data Visualization
+
+Python Programming
+
+Statistical Interpretation
+
+Problem-Solving
+
+👨‍💻 Author
+
+Rizwan Khan
+Aspiring AI & Machine Learning Engineer
+Passionate about Data Science, Machine Learning, and AI-driven solutions.
